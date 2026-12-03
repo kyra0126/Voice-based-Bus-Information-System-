@@ -1,0 +1,10 @@
+ultralytics>=8.2        # YOLO 버스 감지 + ByteTrack (torch 자동 설치)
+lap>=0.5.12             # ByteTrack 의존성
+easyocr>=1.7            # 번호판 인식 (CRNN)
+opencv-python==4.12.0.88          # 버전 고정 (최신 버전은 Mac에서 소스 빌드가 걸림)
+opencv-python-headless==4.12.0.88
+numpy
+Pillow
+gTTS                    # 음성 안내 (인터넷 필요, 없으면 macOS 'say'로 자동 대체)
+requests                # 버스위치정보 API
+huggingface_hub         # 번호판 YOLO 공개 가중치 다운로드

@@ -1,0 +1,10 @@
+venv/
+__pycache__/
+.DS_Store
+*.pt
+bus_project/sim_out/
+bus_project/eval_out/
+bus_project/data/val_crops/
+*.mp4
+*.mp3
+.env
