@@ -1,3 +1,6 @@
+본 프로젝트는 건국대학교 컴퓨터공학부 졸업프로젝트1 결과물임
+
+
 # 🚌 Bus Information Guidance System for the Visually Impaired
 
 ### 🌍 Project Overview
